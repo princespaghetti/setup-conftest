@@ -25,10 +25,10 @@
   "author": "princespaghetti",
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "^3.0.0",
-    "@actions/github": "^9.1.0",
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1",
     "@actions/tool-cache": "^4.0.0",
-    "semver": "^7.8.0"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -36,7 +36,7 @@
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-typescript": "^12.3.0",
     "@types/node": "^26.6.2",
-    "@types/semver": "^7.7.1",
+    "@types/semver": "^7.8.0",
     "eslint": "^10.16.0",
     "prettier": "3.10.1",
     "rollup": "^4.69.1",
